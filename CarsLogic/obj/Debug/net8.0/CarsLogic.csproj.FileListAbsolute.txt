@@ -1,0 +1,11 @@
+C:\Users\Abdelrahman\source\repos\AlhayekCars\CarsLogic\bin\Debug\net8.0\CarsLogic.deps.json
+C:\Users\Abdelrahman\source\repos\AlhayekCars\CarsLogic\bin\Debug\net8.0\CarsLogic.dll
+C:\Users\Abdelrahman\source\repos\AlhayekCars\CarsLogic\bin\Debug\net8.0\CarsLogic.pdb
+C:\Users\Abdelrahman\source\repos\AlhayekCars\CarsLogic\obj\Debug\net8.0\CarsLogic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abdelrahman\source\repos\AlhayekCars\CarsLogic\obj\Debug\net8.0\CarsLogic.AssemblyInfoInputs.cache
+C:\Users\Abdelrahman\source\repos\AlhayekCars\CarsLogic\obj\Debug\net8.0\CarsLogic.AssemblyInfo.cs
+C:\Users\Abdelrahman\source\repos\AlhayekCars\CarsLogic\obj\Debug\net8.0\CarsLogic.csproj.CoreCompileInputs.cache
+C:\Users\Abdelrahman\source\repos\AlhayekCars\CarsLogic\obj\Debug\net8.0\CarsLogic.dll
+C:\Users\Abdelrahman\source\repos\AlhayekCars\CarsLogic\obj\Debug\net8.0\refint\CarsLogic.dll
+C:\Users\Abdelrahman\source\repos\AlhayekCars\CarsLogic\obj\Debug\net8.0\CarsLogic.pdb
+C:\Users\Abdelrahman\source\repos\AlhayekCars\CarsLogic\obj\Debug\net8.0\ref\CarsLogic.dll
