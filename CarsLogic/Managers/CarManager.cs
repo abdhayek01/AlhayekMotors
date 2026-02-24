@@ -31,13 +31,21 @@ namespace CarsLogic.Managers
 
         public void BuyCar(int id, string brand, string model, int year, FuelType fuelType, decimal buyPrice)
         {
-            if (year < 1950 || year > 2026)
-                throw new ArgumentException("Year must be between 1950 and 2026.");
-
-            if (string.IsNullOrWhiteSpace(brand))
-                throw new ArgumentException("Brand is required.");
+            CheckCarManifactureYear(year);
+            CheckCarBrand(brand);
+           
 
             _repo.Add(new Car(id, brand.Trim(), model.Trim(), year, fuelType, buyPrice));
+        }
+        private void CheckCarManifactureYear(int year)
+        {
+            if (year < 1950 || year > 2026)
+                throw new ArgumentException("Year must be between 1950 and 2026.");
+        }
+        private void CheckCarBrand(string brand)
+        {
+            if (string.IsNullOrWhiteSpace(brand))
+                throw new ArgumentException("Brand is required.");
         }
 
         public List<Car> GetAll()
